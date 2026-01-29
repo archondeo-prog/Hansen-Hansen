@@ -1,0 +1,8 @@
+{
+  "name": "Mathema: Bimbel Matematika AI",
+  "description": "Aplikasi bimbingan belajar matematika komprehensif dengan materi lengkap, latihan soal, dan tutor AI cerdas untuk membantu siswa memahami konsep matematika dengan mudah.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
